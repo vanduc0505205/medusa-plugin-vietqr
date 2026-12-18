@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+.medusa/
+dist/
+.cache/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.keystore
+*.p12
+*.sqlite
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+yalc.lock
+.yalc/
